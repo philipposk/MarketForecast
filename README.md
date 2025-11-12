@@ -1,0 +1,1 @@
+The MarketForecast app uses machine learning and statistical models to analyze and forecast time-dependent data such as cryptocurrency prices, stock values, and macro trends. It visualizes historical patterns, detects anomalies, and generates predictive insights to support data-driven investment and market analysis decisions.
